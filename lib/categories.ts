@@ -1,0 +1,18 @@
+export const categories = [
+  { name: "Groceries", icon: "🥬" },
+  { name: "Fuel", icon: "⛽" },
+  { name: "Medicines", icon: "💊" },
+  { name: "Bills", icon: "⚡" },
+  { name: "Shopping", icon: "🛍️" },
+  { name: "Emergency", icon: "🚨" },
+  { name: "Education", icon: "📚" },
+  { name: "Entertainment", icon: "🎬" },
+  { name: "Househelp", icon: "🧹" },
+  { name: "Vehicle Cleaner", icon: "🚗" },
+  { name: "Doctor Visits", icon: "🩺" },
+  { name: "Daily Transport", icon: "🚌" },
+  { name: "Gifting", icon: "🎁" },
+  { name: "Hangouts", icon: "🍔" },
+  { name: "Trips", icon: "✈️" },
+  { name: "Others", icon: "💰" },
+];
